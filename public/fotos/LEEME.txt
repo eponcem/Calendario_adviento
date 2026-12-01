@@ -1,0 +1,7 @@
+¡Guarda aquí las fotos que quieras usar en los recuerdos del calendario!
+
+Por ejemplo, si pones una foto llamada "nuestra-foto-1.jpg" en esta carpeta,
+en el archivo `src/config/calendario.js` solo tienes que escribir:
+  foto: './fotos/nuestra-foto-1.jpg'
+
+Formatos recomendados: .jpg, .jpeg, .png o .webp.

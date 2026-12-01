@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7EEFF" />
+      <stop offset="100%" stop-color="#A8D8FF" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="34" fill="url(#sky)" />
+  <!-- Floppy cloud ears -->
+  <ellipse cx="26" cy="76" rx="22" ry="11" transform="rotate(-18 26 76)" fill="#FFFDF9" stroke="#C5DCF0" stroke-width="2.5" />
+  <ellipse cx="102" cy="76" rx="22" ry="11" transform="rotate(18 102 76)" fill="#FFFDF9" stroke="#C5DCF0" stroke-width="2.5" />
+  <!-- Head -->
+  <ellipse cx="64" cy="74" rx="33" ry="26" fill="#FFFDF9" stroke="#C5DCF0" stroke-width="2.5" />
+  <!-- Santa hat -->
+  <path d="M40 53 C44 26, 78 22, 92 44 C82 42, 74 46, 72 52 Z" fill="#E54B5F" />
+  <circle cx="94" cy="45" r="7.5" fill="#FFFDF9" stroke="#E8D8D8" stroke-width="1.5" />
+  <rect x="37" y="47" width="46" height="10" rx="5" fill="#FFFDF9" stroke="#E8D8D8" stroke-width="1.5" />
+  <!-- Eyes -->
+  <ellipse cx="51" cy="75" rx="3.4" ry="4.4" fill="#4BA3E3" />
+  <ellipse cx="77" cy="75" rx="3.4" ry="4.4" fill="#4BA3E3" />
+  <circle cx="50" cy="73.5" r="1.2" fill="#FFFFFF" />
+  <circle cx="76" cy="73.5" r="1.2" fill="#FFFFFF" />
+  <!-- Cheeks -->
+  <ellipse cx="43" cy="81" rx="5.5" ry="3.2" fill="#FFB7C5" opacity="0.8" />
+  <ellipse cx="85" cy="81" rx="5.5" ry="3.2" fill="#FFB7C5" opacity="0.8" />
+  <!-- Smile -->
+  <path d="M58 80 Q61 84 64 80 Q67 84 70 80" fill="none" stroke="#5A7696" stroke-width="2.2" stroke-linecap="round" />
+</svg>
