@@ -99,7 +99,7 @@ export const REGALOS_24_DIAS = [
       codigo: 'CINNA-PELIS-02',
       titulo: 'Maratón de Películas Navideñas',
       beneficio:
-        'Tú eliges la película (o las dos), las mantitas más suaves y yo preparo chocolate caliente con malvaviscos y algo rico para picar.',
+        'Tú eliges la película mientras yo preparo chocolate caliente con marshmallow y algo rico para picar.',
       validez: 'Válido cuando tú quieras, sin fecha de vencimiento',
       condicion: 'Incluye abrazos ilimitados y cero celulares.',
     },
