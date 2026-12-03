@@ -110,13 +110,13 @@ export const REGALOS_24_DIAS = [
     tipo: 'cupon',
     estilo: 'crema',
     titulo: 'Desayuno hecho con amor',
-    subtitulo: 'Cupón para consentirte en la mañana 🥞',
+    subtitulo: 'Cupón para cama 🥞',
     icono: '🥞',
     cupon: {
       codigo: 'CINNA-DESAYUNO-03',
-      titulo: 'Vale por un Desayuno Preparado por Mí',
+      titulo: 'Cupon por un Desayuno Preparado por Mí',
       beneficio:
-        'Tú solo relájate y elige qué se te antoja desayunar; yo me encargo de prepararte todo rico, calentito y servírtelo con mucho cariño.',
+        'Tú solo relájate y elige qué se te antoja desayunar y yo me encargo de prepararte todo y servírtelo con mucho cariño en la cama.',
       validez: 'Válido cualquier mañana que tú quieras',
       condicion: 'No tienes que mover ni un dedo en la cocina, solo disfrutar.',
     },
@@ -132,9 +132,9 @@ export const REGALOS_24_DIAS = [
     icono: '✨',
     raspadita: {
       instruccion: 'Desliza tu dedo o cursor sobre la nieve dorada para revelar tu premio:',
-      premioTitulo: '¡Antojo dulce a domicilio!',
+      premioTitulo: 'Antojo dulce, tendremos que ir por un boba lola',
       premioTexto:
-        'Hoy (o el día que quieras) te debo tu postre, helado o rol de canela favorito. Solo dímelo y lo consigo para ti.',
+        'Hoy o el dia que quieras te debo tu bobalola, Solo dímelo y lo consigo para ti.',
       etiqueta: 'Premio desbloqueado 🧁',
     },
   },
