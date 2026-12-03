@@ -107,20 +107,20 @@ export const REGALOS_24_DIAS = [
   },
   {
     dia: 3,
-    tipo: 'cancion',
+    tipo: 'cupon',
     estilo: 'crema',
-    titulo: 'Una canción para encender diciembre',
-    subtitulo: 'Dedicatoria musical #1',
-    icono: '🎵',
-    cancion: {
-      titulo: 'All I Want for Christmas Is You',
-      artista: 'Mariah Carey (o cámbiala por su canción favorita)',
-      // Pega aquí el enlace real de Spotify o YouTube que quieras dedicarle:
-      url: 'https://open.spotify.com/search/All%20I%20Want%20for%20Christmas%20Is%20You',
-      plataforma: 'Escuchar canción',
-      dedicatoria:
-        'Cada vez que suena algo navideño pienso en lo afortunado que soy de cerrar este año a tu lado. No necesito nada debajo del árbol si estás conmigo.',
+    titulo: 'Desayuno hecho con amor',
+    subtitulo: 'Cupón para consentirte en la mañana 🥞',
+    icono: '🥞',
+    cupon: {
+      codigo: 'CINNA-DESAYUNO-03',
+      titulo: 'Vale por un Desayuno Preparado por Mí',
+      beneficio:
+        'Tú solo relájate y elige qué se te antoja desayunar; yo me encargo de prepararte todo rico, calentito y servírtelo con mucho cariño.',
+      validez: 'Válido cualquier mañana que tú quieras',
+      condicion: 'No tienes que mover ni un dedo en la cocina, solo disfrutar.',
     },
+    notaExtra: 'Cuando quieras cobrar tu desayuno, toca el botón de canjear y muéstramelo.',
   },
   {
     dia: 4,
