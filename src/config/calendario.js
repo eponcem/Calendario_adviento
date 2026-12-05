@@ -140,19 +140,20 @@ export const REGALOS_24_DIAS = [
   },
   {
     dia: 5,
-    tipo: 'foto',
+    tipo: 'cupon',
     estilo: 'menta',
-    titulo: 'Uno de mis momentos favoritos contigo',
-    subtitulo: 'Recuerdo Polaroid #1',
-    icono: '📸',
-    polaroid: {
-      // Cambia esta ruta cuando subas tu foto a `public/fotos/foto-1.jpg`
-      imagen: './images/hero-villa.jpg',
-      fecha: 'Un recuerdo que atesoro ✨',
-      leyenda: 'Contigo cualquier día normal se vuelve mágico',
-      mensaje:
-        'Puedes cambiar esta imagen por una foto nuestra en la carpeta public/fotos/. Mientras tanto, quiero recordarte que cada instante a tu lado es mi lugar seguro favorito.',
+    titulo: 'Cena romántica o salida nocturna',
+    subtitulo: 'Una noche especial solo para los dos ',
+    icono: '🌙',
+    cupon: {
+      codigo: 'CINNA-NOCHE-05',
+      titulo: 'Cena Romántica o Salida Nocturna',
+      beneficio:
+        'Tendremos una cena romántica bien linda para disfrutar muito que nos amamos.',
+      validez: 'Válido cualquier noche que tú elijas',
+      condicion: 'tú solo disfruta la noite.',
     },
+    notaExtra: 'Cuando quieras usarlo, toca el botón de canjear y muéstramelo, avisame con dias de anticipacion.',
   },
   {
     dia: 6,
